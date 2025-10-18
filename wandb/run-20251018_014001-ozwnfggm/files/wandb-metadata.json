@@ -1,0 +1,26 @@
+{
+  "os": "Windows-10-10.0.26100-SP0",
+  "python": "CPython 3.11.13",
+  "startedAt": "2025-10-17T16:40:01.715315Z",
+  "program": "<python with no main file>",
+  "git": {
+    "remote": "https://github.com/linklab/link_dl.git",
+    "commit": "b324db97b0fa6f52707a399babfff4fa80c103ce"
+  },
+  "email": "judy293@koreatech.ac.kr",
+  "root": "c:\\Users\\judy2\\link_dl\\_03_homeworks\\homework_2",
+  "host": "지니예의노튜뷱",
+  "executable": "c:\\Users\\judy2\\anaconda3\\envs\\link_dl\\python.exe",
+  "cpu_count": 4,
+  "cpu_count_logical": 8,
+  "disk": {
+    "/": {
+      "total": "493129560064",
+      "used": "339774373888"
+    }
+  },
+  "memory": {
+    "total": "16837521408"
+  },
+  "writerId": "lmzynzgiosgar08twkg9jfsdd6ktsni4"
+}

@@ -1,0 +1,63 @@
+_wandb:
+    value:
+        cli_version: 0.22.2
+        e:
+            f2sjezrodtrn140vgbwupikmq9c31nub:
+                cpu_count: 4
+                cpu_count_logical: 8
+                disk:
+                    /:
+                        total: "493129560064"
+                        used: "339778994176"
+                email: judy293@koreatech.ac.kr
+                executable: c:\Users\judy2\anaconda3\envs\link_dl\python.exe
+                git:
+                    commit: b324db97b0fa6f52707a399babfff4fa80c103ce
+                    remote: https://github.com/linklab/link_dl.git
+                host: 지니예의노튜뷱
+                memory:
+                    total: "16837521408"
+                os: Windows-10-10.0.26100-SP0
+                program: <python with no main file>
+                python: CPython 3.11.13
+                root: c:\Users\judy2\link_dl\_03_homeworks\homework_2
+                startedAt: "2025-10-17T17:57:01.759274Z"
+                writerId: f2sjezrodtrn140vgbwupikmq9c31nub
+        m: []
+        python_version: 3.11.13
+        t:
+            "1":
+                - 1
+                - 5
+                - 53
+            "2":
+                - 1
+                - 5
+                - 53
+            "3":
+                - 2
+                - 13
+                - 16
+            "4": 3.11.13
+            "5": 0.22.2
+            "8":
+                - 1
+                - 3
+            "12": 0.22.2
+            "13": windows-amd64
+activation:
+    value: sigmoid
+bs:
+    value: 32
+dropout:
+    value: 0
+epochs:
+    value: 50
+hidden:
+    value:
+        - 64
+        - 32
+lr:
+    value: 0.001
+wd:
+    value: 0
